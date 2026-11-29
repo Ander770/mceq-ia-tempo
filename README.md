@@ -31,14 +31,20 @@ Desenho: pareado por desenvolvedor (16 desenvolvedores fizeram tarefas nas duas 
 2. Baixar os dados: `python baixar_dados.py` (o arquivo vai para `dados/brutos/`)
 3. Abrir e executar `analise.ipynb` do início ao fim
 
+## Análise complementar (4 grupos)
+
+Recomendada na orientação de 26/11/2026 e registrada em `adendo_protocolo.md` antes de ser executada. Compara 4 grupos: complexidade estimada antes do sorteio (curta: até 60 min; longa: mais de 60 min) × condição (sem IA / com IA). Está na parte 11 do notebook.
+
 ## Estrutura
 
 ```
-protocolo.pdf      protocolo de 1 página (escrito antes da análise)
-analise.ipynb      análise completa: limpeza, descritiva, figura e teste
-baixar_dados.py    script que baixa os dados da fonte original
-requirements.txt   bibliotecas usadas
-dados/brutos/      dados originais, criados pelo script (não editar à mão)
-dados/limpos/      dados limpos, gerados pela análise
-figuras1.pgn           figura do artigo, gerada pela análise
+protocolo.pdf         protocolo de 1 página (escrito antes da análise)
+adendo_protocolo.md   plano da análise complementar com 4 grupos (escrito antes de executá-la)
+analise.ipynb         análise completa: limpeza, descritiva, figuras e testes
+baixar_dados.py       script que baixa os dados da fonte original
+requirements.txt      bibliotecas usadas
+figura1.png           Figura 1 do artigo (teste principal), gerada pela parte 6
+figura2.png           Figura 2 (4 grupos), gerada pela parte 11
+dados/brutos/         dados originais, criados pelo script (não editar à mão)
+dados/limpos/         dados limpos, gerados pela análise
 ```
